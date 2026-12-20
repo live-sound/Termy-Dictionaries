@@ -31,6 +31,8 @@ for offline, case-insensitive lookup. The conversion:
   canonical translations;
 - turns a page that only says which word its own is a form or another spelling of
   into a form of that word;
+- adds the inflected forms other Wiktionary editions list for a word where its
+  own edition lists none;
 - removes inflection-only senses, the literal senses of idioms, rows of inflection
   tables that only repeat another row with helper verbs or pronouns, obsolete,
   archaic and dated synonyms, empty records, source-parser metadata, and data not
