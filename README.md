@@ -11,10 +11,10 @@ it directly; large pack files are not stored in Git history.
 
 | Source language | Definition language | Download | Installed | Release |
 |---|---|---:|---:|---|
-| English | English | 210.7 MB | 490.9 MB | [`dictionaries-v6-2026.10.22`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.10.22) |
-| German | German | 187.2 MB | 654.1 MB | [`dictionaries-v6-2026.10.22`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.10.22) |
-| French | French | 229.1 MB | 663.1 MB | [`dictionaries-v6-2026.10.22`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.10.22) |
-| Spanish | Spanish | 75.3 MB | 213.0 MB | [`dictionaries-v6-2026.10.22`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.10.22) |
+| English | English | 221.3 MB | 518.8 MB | [`dictionaries-v6-2026.12.20`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20) |
+| German | German | 155.4 MB | 472.7 MB | [`dictionaries-v6-2026.12.20`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20) |
+| French | French | 256.7 MB | 732.7 MB | [`dictionaries-v6-2026.12.20`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20) |
+| Spanish | Spanish | 76.2 MB | 211.5 MB | [`dictionaries-v6-2026.12.20`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20) |
 | Italian | Italian | 43.6 MB | 134.0 MB | [`dictionaries-v6-2026.10.22`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.10.22) |
 | Portuguese | Portuguese | 42.1 MB | 103.6 MB | [`dictionaries-v6-2026.10.22`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.10.22) |
 | Swedish | English | 32.3 MB | 78.4 MB | [`dictionaries-v6-2026.10.22`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.10.22) |

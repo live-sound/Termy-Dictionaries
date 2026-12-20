@@ -29,9 +29,12 @@ for offline, case-insensitive lookup. The conversion:
   per sense, textual IPA pronunciations, up to eight synonyms per headword and
   part of speech, the grammatical gender of nouns, inflected-form mappings, and
   canonical translations;
-- removes inflection-only senses, obsolete, archaic and dated synonyms, empty
-  records, source-parser metadata, and data not exposed by Termy's dictionary
-  experience;
+- turns a page that only says which word its own is a form or another spelling of
+  into a form of that word;
+- removes inflection-only senses, the literal senses of idioms, rows of inflection
+  tables that only repeat another row with helper verbs or pronouns, obsolete,
+  archaic and dated synonyms, empty records, source-parser metadata, and data not
+  exposed by Termy's dictionary experience;
 - deduplicates lemmas, definitions, forms, synonyms, and translation surfaces;
 - maps compatible language aliases such as `nb` to `no` and `sh` to `hr`;
 - supplements safely matched entries with canonical translation links from the

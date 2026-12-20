@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-22T22:20:58Z",
+  "updated_at": "2026-12-20T15:43:53Z",
   "packs": [
     {
       "source_language": "en",
       "source_language_name": "English",
-      "version": "2026.10.22",
-      "release_tag": "dictionaries-v6-2026.10.22",
+      "version": "2026.12.20",
+      "release_tag": "dictionaries-v6-2026.12.20",
       "asset": {
         "name": "termy-dictionary-en.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.10.22/termy-dictionary-en.sqlite.gz",
-        "bytes": 210711685,
-        "sha256": "e32ff9bda3416c10e465ae02c5102a23939b505318eb907f8e35a52536e93d62",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20/termy-dictionary-en.sqlite.gz",
+        "bytes": 221339637,
+        "sha256": "d99dab49a8c72dcdc825786b2f06cad8a832a7ddd9a36275af9abd8590539c32",
         "compression": "gzip"
       },
       "database": {
-        "bytes": 490930176,
-        "sha256": "14091a14ac159296a5e3620988a2cce41ee9b30168f4f32252611b01772aedc5",
+        "bytes": 518782976,
+        "sha256": "df3ae75f37c8bec10bbc5dd15868dbbd7d98d218a1eecd86560cc67d3781840b",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
       },
       "content": {
-        "lemmas": 747050,
-        "senses": 1081117,
-        "forms": 1550912,
-        "translation_groups": 1083190,
-        "cefr_entries": 7996,
-        "translation_entries": 1877434,
-        "pronunciation_entries": 224005,
-        "synonym_entries": 281364,
+        "lemmas": 749423,
+        "senses": 1082205,
+        "forms": 1665819,
+        "translation_groups": 1093182,
+        "cefr_entries": 8007,
+        "translation_entries": 1892830,
+        "pronunciation_entries": 226551,
+        "synonym_entries": 281876,
         "noun_gender_entries": 0,
         "definition_language": "en",
         "target_languages": [
@@ -68,7 +68,7 @@
         "name": "English Wiktionary via Kaikki/Wiktextract",
         "edition_language": "en",
         "url": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl",
-        "sha256": "9978ce34256e4143c3498387564d293a9a2971ef376c1e038d369a2021c02195",
+        "sha256": "ce2b80e5ad1132f14cedd2f531a606e1f0c6aeab422d50515e88db13a16a59a7",
         "license": "CC-BY-SA-4.0",
         "attribution": "English Wiktionary contributors"
       }
@@ -76,32 +76,32 @@
     {
       "source_language": "de",
       "source_language_name": "German",
-      "version": "2026.10.22",
-      "release_tag": "dictionaries-v6-2026.10.22",
+      "version": "2026.12.20",
+      "release_tag": "dictionaries-v6-2026.12.20",
       "asset": {
         "name": "termy-dictionary-de.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.10.22/termy-dictionary-de.sqlite.gz",
-        "bytes": 187201506,
-        "sha256": "256ea463b8256a84d6f8cf12a56a04299bb76e39c9a442ffed296106455e7cc3",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20/termy-dictionary-de.sqlite.gz",
+        "bytes": 155358609,
+        "sha256": "c3ea3eb99f6fc10ed1ed0cf8564485d22c67a3ecaedd2638ab29fe0f348ee939",
         "compression": "gzip"
       },
       "database": {
-        "bytes": 654110720,
-        "sha256": "911609b8ea399993c8e4d6122b00e3e9a1455fac9f18c8342a25268bd2f2acca",
+        "bytes": 472748032,
+        "sha256": "da2dcca24ebd8afb2b491cd4ba87e089cd50b04892e85639b03c7f55caafbcd5",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
       },
       "content": {
-        "lemmas": 181406,
-        "senses": 240708,
-        "forms": 5623962,
-        "translation_groups": 1506054,
+        "lemmas": 183269,
+        "senses": 243003,
+        "forms": 3540957,
+        "translation_groups": 1236842,
         "cefr_entries": 0,
-        "translation_entries": 9574993,
-        "pronunciation_entries": 200083,
-        "synonym_entries": 143878,
-        "noun_gender_entries": 119710,
+        "translation_entries": 4112047,
+        "pronunciation_entries": 202095,
+        "synonym_entries": 144258,
+        "noun_gender_entries": 120557,
         "definition_language": "de",
         "target_languages": [
           "en",
@@ -139,7 +139,7 @@
         "name": "German Wiktionary via Kaikki/Wiktextract",
         "edition_language": "de",
         "url": "https://kaikki.org/dictionary/downloads/de/de-extract.jsonl.gz",
-        "sha256": "d65ab58bd076524ee009b9ff5c8d7793fc505eab53cb2542d7d7c4fcb56f8bd6",
+        "sha256": "e73ab6c137ccc7bf44ae1ac7e8b6be2b723afffaa035201d85acaa7434a5e787",
         "license": "CC-BY-SA-4.0",
         "attribution": "German Wiktionary contributors"
       }
@@ -147,31 +147,31 @@
     {
       "source_language": "fr",
       "source_language_name": "French",
-      "version": "2026.10.22",
-      "release_tag": "dictionaries-v6-2026.10.22",
+      "version": "2026.12.20",
+      "release_tag": "dictionaries-v6-2026.12.20",
       "asset": {
         "name": "termy-dictionary-fr.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.10.22/termy-dictionary-fr.sqlite.gz",
-        "bytes": 229110814,
-        "sha256": "8c8419efc7856405fb3d3ac5bb550642302a656080ae2f964a1a2fae9668e9dd",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20/termy-dictionary-fr.sqlite.gz",
+        "bytes": 256670676,
+        "sha256": "d8ca1cd728cba38617613a501846481e1d4cdf54c62c83ca0c9b40b50da5de96",
         "compression": "gzip"
       },
       "database": {
-        "bytes": 663093248,
-        "sha256": "8c95de7a50b4bad1ff115762029e37d9ea8f27ee3b48dd45ce3307d9f9655b43",
+        "bytes": 732712960,
+        "sha256": "7d4c728a4a248b8765d7329ab998cac41b498321342781686854cb0eecf6a90c",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
       },
       "content": {
-        "lemmas": 520631,
-        "senses": 700445,
-        "forms": 4359017,
-        "translation_groups": 1323859,
+        "lemmas": 517180,
+        "senses": 696997,
+        "forms": 4663474,
+        "translation_groups": 1306671,
         "cefr_entries": 0,
-        "translation_entries": 3765707,
-        "pronunciation_entries": 381779,
-        "synonym_entries": 139354,
+        "translation_entries": 3686678,
+        "pronunciation_entries": 378267,
+        "synonym_entries": 139313,
         "noun_gender_entries": 256379,
         "definition_language": "fr",
         "target_languages": [
@@ -210,7 +210,7 @@
         "name": "French Wiktionary via Kaikki/Wiktextract",
         "edition_language": "fr",
         "url": "https://kaikki.org/dictionary/downloads/fr/fr-extract.jsonl.gz",
-        "sha256": "968f7df0c64632ec64444f9cabc4019b4ecad8284407a5e053f85a54b1b21f19",
+        "sha256": "7ce93a41370445753c98199847faf9d1ad720db52fc402fa8fe9e52fd4a3f222",
         "license": "CC-BY-SA-4.0",
         "attribution": "French Wiktionary contributors"
       }
@@ -218,31 +218,31 @@
     {
       "source_language": "es",
       "source_language_name": "Spanish",
-      "version": "2026.10.22",
-      "release_tag": "dictionaries-v6-2026.10.22",
+      "version": "2026.12.20",
+      "release_tag": "dictionaries-v6-2026.12.20",
       "asset": {
         "name": "termy-dictionary-es.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.10.22/termy-dictionary-es.sqlite.gz",
-        "bytes": 75325918,
-        "sha256": "fe8c63c3a6408451f8906e4891c43f0db49fea6b7da1db6c055ada94310fc314",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20/termy-dictionary-es.sqlite.gz",
+        "bytes": 76192536,
+        "sha256": "53758366481f7c321c2f856ccb2033e082504fba297eaf3da959eee1819a4155",
         "compression": "gzip"
       },
       "database": {
-        "bytes": 213028864,
-        "sha256": "7f8856a879c23a9f87ba5ed63ba7c3f09e3b65b5a3ebcb8a01a3dfce554c57cf",
+        "bytes": 211451904,
+        "sha256": "aaf92adfeb73106f2446af042a04883863d4adcdaa3f250983f62a894c22e766",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
       },
       "content": {
-        "lemmas": 137928,
-        "senses": 204219,
-        "forms": 1921017,
-        "translation_groups": 727571,
+        "lemmas": 136066,
+        "senses": 202355,
+        "forms": 1558995,
+        "translation_groups": 724008,
         "cefr_entries": 0,
-        "translation_entries": 2786187,
-        "pronunciation_entries": 203176,
-        "synonym_entries": 74014,
+        "translation_entries": 2771573,
+        "pronunciation_entries": 200611,
+        "synonym_entries": 73999,
         "noun_gender_entries": 41016,
         "definition_language": "es",
         "target_languages": [
@@ -281,7 +281,7 @@
         "name": "Spanish Wiktionary via Kaikki/Wiktextract",
         "edition_language": "es",
         "url": "https://kaikki.org/dictionary/downloads/es/es-extract.jsonl.gz",
-        "sha256": "46e1f04f4354fc81708f0397961723fa28e512d7c4b45b551b6fb4bb36ff8ddb",
+        "sha256": "d38b48c84cb3a61cac0ff2d596871fb6c3bc574aaedfcbcfc667e1831d9e48fc",
         "license": "CC-BY-SA-4.0",
         "attribution": "Spanish Wiktionary contributors"
       }
