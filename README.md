@@ -11,36 +11,36 @@ it directly; large pack files are not stored in Git history.
 
 | Source language | Definition language | Download | Installed | Release |
 |---|---|---:|---:|---|
-| English | English | 221.3 MB | 518.8 MB | [`dictionaries-v6-2026.12.20`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20) |
-| German | German | 155.4 MB | 472.7 MB | [`dictionaries-v6-2026.12.20`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20) |
-| French | French | 256.7 MB | 732.7 MB | [`dictionaries-v6-2026.12.20`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20) |
-| Spanish | Spanish | 76.2 MB | 211.5 MB | [`dictionaries-v6-2026.12.20`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20) |
-| Italian | Italian | 38.5 MB | 94.7 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Portuguese | Portuguese | 43.0 MB | 106.7 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Swedish | English | 39.1 MB | 95.4 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Vietnamese | Vietnamese | 13.7 MB | 33.7 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Polish | Polish | 78.6 MB | 224.9 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Dutch | Dutch | 84.5 MB | 215.0 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Czech | Czech | 36.1 MB | 101.1 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Turkish | Turkish | 58.4 MB | 175.1 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Russian | Russian | 181.8 MB | 674.4 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Ukrainian | English | 33.6 MB | 106.8 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Japanese | Japanese | 40.6 MB | 99.3 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Chinese | Chinese | 20.8 MB | 46.9 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Korean | Korean | 16.1 MB | 37.2 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Hindi | English | 19.8 MB | 64.2 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Thai | Thai | 9.5 MB | 28.1 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Romanian | English | 42.3 MB | 114.3 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Hungarian | English | 76.6 MB | 236.8 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Danish | English | 20.5 MB | 47.8 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Norwegian Bokmål | English | 18.2 MB | 41.1 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Finnish | English | 648.3 MB | 2574.7 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Croatian | English | 24.2 MB | 77.6 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Slovak | English | 13.5 MB | 36.0 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Belarusian | English | 15.2 MB | 43.6 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Bulgarian | English | 29.3 MB | 82.8 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Macedonian | English | 34.0 MB | 115.6 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
-| Greek | Greek | 103.4 MB | 396.3 MB | [`dictionaries-v6-2026.12.20.1`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.1) |
+| English | English | 222.3 MB | 520.4 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| German | German | 156.4 MB | 474.5 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| French | French | 257.6 MB | 734.2 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Spanish | Spanish | 76.9 MB | 212.7 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Italian | Italian | 39.1 MB | 95.7 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Portuguese | Portuguese | 43.5 MB | 107.5 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Swedish | English | 39.9 MB | 96.7 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Vietnamese | Vietnamese | 13.9 MB | 33.9 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Polish | Polish | 79.2 MB | 226.1 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Dutch | Dutch | 85.2 MB | 216.1 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Czech | Czech | 36.4 MB | 101.6 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Turkish | Turkish | 58.8 MB | 175.8 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Russian | Russian | 182.8 MB | 676.0 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Ukrainian | English | 34.1 MB | 107.7 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Japanese | Japanese | 41.1 MB | 100.1 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Chinese | Chinese | 31.7 MB | 71.6 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Korean | Korean | 16.3 MB | 37.6 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Hindi | English | 20.2 MB | 64.8 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Thai | Thai | 9.6 MB | 28.3 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Romanian | English | 42.8 MB | 115.0 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Hungarian | English | 77.4 MB | 238.1 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Danish | English | 20.9 MB | 48.6 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Norwegian Bokmål | English | 18.7 MB | 41.8 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Finnish | English | 649.6 MB | 2576.9 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Croatian | English | 24.3 MB | 78.0 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Slovak | English | 13.7 MB | 36.4 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Belarusian | English | 15.5 MB | 44.3 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Bulgarian | English | 29.8 MB | 83.8 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Macedonian | English | 34.4 MB | 116.2 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Greek | Greek | 103.8 MB | 397.0 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
 
 The canonical machine-readable catalog is [`manifest.json`](manifest.json).
 Clients should verify the asset's SHA-256 checksum before installation.
