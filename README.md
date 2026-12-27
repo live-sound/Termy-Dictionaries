@@ -11,7 +11,7 @@ it directly; large pack files are not stored in Git history.
 
 | Source language | Definition language | Download | Installed | Release |
 |---|---|---:|---:|---|
-| English | English | 222.3 MB | 520.4 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| English | English | 222.9 MB | 521.2 MB | [`dictionaries-v6-2026.12.27`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.27) |
 | German | German | 156.4 MB | 474.5 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
 | French | French | 257.6 MB | 734.2 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
 | Spanish | Spanish | 76.9 MB | 212.7 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
@@ -22,7 +22,7 @@ it directly; large pack files are not stored in Git history.
 | Polish | Polish | 79.2 MB | 226.1 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
 | Dutch | Dutch | 85.2 MB | 216.1 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
 | Czech | Czech | 36.4 MB | 101.6 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
-| Turkish | Turkish | 58.8 MB | 175.8 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
+| Turkish | Turkish | 59.0 MB | 176.4 MB | [`dictionaries-v6-2026.12.27`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.27) |
 | Russian | Russian | 182.8 MB | 676.0 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
 | Ukrainian | English | 34.1 MB | 107.7 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
 | Japanese | Japanese | 41.1 MB | 100.1 MB | [`dictionaries-v6-2026.12.20.2`](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.20.2) |
@@ -49,7 +49,8 @@ Clients should verify the asset's SHA-256 checksum before installation.
 
 Translations are the canonical translations present in Wiktionary, supplemented
 with canonical translation links from the English pack when a source entry can
-be matched safely. This is not a complete translation matrix: a sense may still
+be matched safely. English and Turkish also include Termy corrections, added
+translations and ordering changes. A sense may still
 have no translation for the selected target language.
 
 Some languages do not currently have a suitable native Kaikki edition. Their

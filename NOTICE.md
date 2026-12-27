@@ -9,6 +9,7 @@ therefore contain English definitions: Swedish, Ukrainian, Hindi, Romanian, Hung
 
 - Wiktionary: https://www.wiktionary.org/
 - English Wiktionary: https://en.wiktionary.org/
+- Turkish Wiktionary: https://tr.wiktionary.org/
 - Contributor histories: available through each entry's history page
 - Copyright information: https://en.wiktionary.org/wiki/Wiktionary:Copyrights
 - Pack license: Creative Commons Attribution-ShareAlike 4.0 International,
@@ -41,6 +42,8 @@ for offline, case-insensitive lookup. The conversion:
 - maps compatible language aliases such as `nb` to `no` and `sh` to `hr`;
 - supplements safely matched entries with canonical translation links from the
   English pack without replacing definitions from the source edition;
+- adds missing English and Turkish entries, definitions and forms, corrects
+  translation errors and orders common equivalents first using AI-assisted edits;
 - stores repeated values as integer identifiers and adds lookup indexes, pack
   metadata, and gzip compression.
 
