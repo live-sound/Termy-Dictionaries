@@ -93,3 +93,9 @@ These packs are adaptations distributed under CC BY-SA 4.0 and provided without
 warranty. Termy is not affiliated with or endorsed by the Wikimedia Foundation,
 Wiktionary, Kaikki.org, or Wiktextract. Each release's notes and `manifest.json`
 identify its source, artifact sizes, checksums, and database schema version.
+
+## Multilingual translation additions
+
+This version adapts the [previous Termy dictionaries](https://github.com/live-sound/Termy-Dictionaries/releases/tag/dictionaries-v6-2026.12.27.1). Termy added English equivalents, multilingual translations, missing entries and glosses. Termy also revised inherited translations, corrected grammatical labels and added alternative readings for ambiguous words. The original Wiktionary definitions and examples were preserved.
+
+The additions use English Wiktionary equivalents, editorial choices and AI assistance. Drafting and checking included [MADLAD-400-3B-MT](https://huggingface.co/Nextcloud-AI/madlad400-3b-mt-ct2-int8) and [M2M100-418M](https://huggingface.co/jncraton/m2m100_418M-ct2-int8). No model weights are distributed. These adaptations are released under the same [CC BY-SA 4.0 license](LICENSE).
