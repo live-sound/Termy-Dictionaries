@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T19:36:55Z",
+  "updated_at": "2026-12-27T20:30:05Z",
   "packs": [
     {
       "source_language": "en",
       "source_language_name": "English",
-      "version": "2026.12.27",
-      "release_tag": "dictionaries-v6-2026.12.27",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-en.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27/termy-dictionary-en.sqlite.gz",
-        "bytes": 222878548,
-        "sha256": "8f6252629d6440bb4778381bbca3ae54071a434b13c22bdc5d044a33f794d73e",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-en.sqlite.gz",
+        "bytes": 222891826,
+        "sha256": "ed63e7c4bc9b8957b29f6afd5f583237dabbdd43adfc84c6353d271f4074f1d3",
         "compression": "gzip"
       },
       "database": {
-        "bytes": 521240576,
-        "sha256": "c2bf976eaa00345fcc65b8d5f36cf20128fe158387513db5efd920fb46a7d0a5",
+        "bytes": 521293824,
+        "sha256": "c58c2c1b2d7ee627eceaf97cd051d6c155ba155f8b84ab47b4395be6a7ea3bb4",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -25,9 +25,9 @@
         "lemmas": 749461,
         "senses": 1082273,
         "forms": 1665894,
-        "translation_groups": 1143721,
+        "translation_groups": 1143977,
         "cefr_entries": 8007,
-        "translation_entries": 1977378,
+        "translation_entries": 1977705,
         "pronunciation_entries": 226564,
         "synonym_entries": 281892,
         "noun_gender_entries": 0,
@@ -76,18 +76,18 @@
     {
       "source_language": "de",
       "source_language_name": "German",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-de.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-de.sqlite.gz",
-        "bytes": 156415284,
-        "sha256": "0bd335b78402a1a3e57e8d39a77d5d3a48b6eeb94fdd820e5a52dee25225ac9e",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-de.sqlite.gz",
+        "bytes": 156827459,
+        "sha256": "17427f31c08d865975c2ab4e077b3d7ff37672334dc44d35e49082810b216870",
         "compression": "gzip"
       },
       "database": {
         "bytes": 474529792,
-        "sha256": "891e4a0c48094f5ec9422c6c5cb935f8c777bdf7b7e07e95c958cb308f8e50b7",
+        "sha256": "697e4355d86854c5d126553b6e95bb36daec06c421ad9b7989d3bd3af1e07f83",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -147,18 +147,18 @@
     {
       "source_language": "fr",
       "source_language_name": "French",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-fr.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-fr.sqlite.gz",
-        "bytes": 257553566,
-        "sha256": "e8830e2c79af0cdfeced7256a995eee92d611b27a8e0b355067932b33fa9b883",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-fr.sqlite.gz",
+        "bytes": 258385252,
+        "sha256": "1e58c844c953c14aa05114c80b549df55c4bd299f95a02330bba1c1880027972",
         "compression": "gzip"
       },
       "database": {
         "bytes": 734208000,
-        "sha256": "367857a0c95f07838168a8b581da5ea1ede2c664ef4903ad8a323e016ce828f4",
+        "sha256": "e7d1cc24fe7a42dcb552252e7829e05ef5e061ea7bcfa6be1c2c3f2a49fc61d7",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -218,18 +218,18 @@
     {
       "source_language": "es",
       "source_language_name": "Spanish",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-es.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-es.sqlite.gz",
-        "bytes": 76916153,
-        "sha256": "8ac0ddcbf831cebda50810172d23d0dae8b0460cc271574623603923921900b9",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-es.sqlite.gz",
+        "bytes": 77243601,
+        "sha256": "151e22dfde33e4106971c0285176fff778aca489a311a3800b13121ad4810742",
         "compression": "gzip"
       },
       "database": {
         "bytes": 212680704,
-        "sha256": "623e6a486ff160a505508b61fe653aaf76795e10e718fae8774f6df8a0f6d9c7",
+        "sha256": "407a5eb3bb6447d56675e48344063d39c2a02d7a173ad69d0f06ebe544c067cb",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -289,18 +289,18 @@
     {
       "source_language": "it",
       "source_language_name": "Italian",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-it.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-it.sqlite.gz",
-        "bytes": 39063016,
-        "sha256": "c97fb41afb2673fa598437162f7af4aa6a499a6028fa8d106cf873600edbb68b",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-it.sqlite.gz",
+        "bytes": 39193401,
+        "sha256": "e9ad1b36b4a3ff32e25e86848df6ab200bc2698292818bc397b876de6bf7a067",
         "compression": "gzip"
       },
       "database": {
         "bytes": 95739904,
-        "sha256": "02aff9145993dc734611c2347bc465a9d20abf6a6bcf9a8bf80376d1fe7e14d6",
+        "sha256": "4d0e2bed05231680fa12effa2b1f0f64a9e190d0c84cd95e2ddaefd6865322b5",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -360,18 +360,18 @@
     {
       "source_language": "pt",
       "source_language_name": "Portuguese",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-pt.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-pt.sqlite.gz",
-        "bytes": 43489773,
-        "sha256": "350e417ddd53c2315a12655a9bcb9e2cadbc292279b72505238fd854b2361a63",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-pt.sqlite.gz",
+        "bytes": 43614436,
+        "sha256": "c70735b4b5c88fcb5faff9baa752ea4e00483a8430d2e15a4cf39adc27d1f10a",
         "compression": "gzip"
       },
       "database": {
         "bytes": 107511808,
-        "sha256": "921921da6e122743a115623775e9475ef83061acf8727b41f21f6de2508c5b57",
+        "sha256": "519b2835fdd650475d2994dc6310204ea67131ed931eac57c539e92365332c02",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -431,18 +431,18 @@
     {
       "source_language": "sv",
       "source_language_name": "Swedish",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-sv.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-sv.sqlite.gz",
-        "bytes": 39859724,
-        "sha256": "68549efb964b5133a74726fd4f7d6a496e49849fe42f03f02c712c1e6b12608f",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-sv.sqlite.gz",
+        "bytes": 39941037,
+        "sha256": "8b012f268234cce1b8ddfb8b17ebe2239c17a6ec37e412b91e25c2cad6dceba0",
         "compression": "gzip"
       },
       "database": {
         "bytes": 96673792,
-        "sha256": "80c1ae96531802fbd1af2d357c96de3c6b2a6f414112b26587f52d6f2d60ead8",
+        "sha256": "72664196315a1ceabc2e1d4ee4ceef25ef28b074e9b6ff1b759d20b4fb8d40e7",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -502,18 +502,18 @@
     {
       "source_language": "vi",
       "source_language_name": "Vietnamese",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-vi.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-vi.sqlite.gz",
-        "bytes": 13902026,
-        "sha256": "5a9629ee19d956606b5ae791d1dcdde69f6c0f9b8dec6b3573b784626192820d",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-vi.sqlite.gz",
+        "bytes": 14453260,
+        "sha256": "911469a2fb7970979c916822295c7056f1df84ffc5ea4183579a31ba50666761",
         "compression": "gzip"
       },
       "database": {
-        "bytes": 33939456,
-        "sha256": "f394ce342fe54543f4373ca4a47dc8a7488bbf99c671a721b38515ac2e054cf3",
+        "bytes": 36134912,
+        "sha256": "e1160950cfbbf983bcc31a757348e4c7a37f59ab9c6d27d9a75981e5bb2a05a3",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -522,9 +522,9 @@
         "lemmas": 39984,
         "senses": 54139,
         "forms": 41872,
-        "translation_groups": 211191,
+        "translation_groups": 217162,
         "cefr_entries": 0,
-        "translation_entries": 725202,
+        "translation_entries": 731176,
         "pronunciation_entries": 167350,
         "synonym_entries": 5818,
         "noun_gender_entries": 0,
@@ -567,24 +567,29 @@
         "url": "https://kaikki.org/dictionary/downloads/vi/vi-extract.jsonl.gz",
         "sha256": "103f368d1b0d5786cd7e7ca183b34385f471eb498dae4885f99c3c83805ed4cb",
         "license": "CC-BY-SA-4.0",
-        "attribution": "Vietnamese Wiktionary contributors"
+        "attribution": "Vietnamese Wiktionary contributors",
+        "english_glosses": {
+          "url": "https://kaikki.org/dictionary/Vietnamese/kaikki.org-dictionary-Vietnamese.jsonl.gz",
+          "sha256": "6adcb83f6a00e17ee2f3f658f7da61e38fd90ceabaa8a5f9bd4d2500cc40d309",
+          "attribution": "English Wiktionary contributors"
+        }
       }
     },
     {
       "source_language": "pl",
       "source_language_name": "Polish",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-pl.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-pl.sqlite.gz",
-        "bytes": 79237073,
-        "sha256": "7686dfe61134c168bea41e8f598bb30b8dcdb1c8ba5765cff7fd41875017acd5",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-pl.sqlite.gz",
+        "bytes": 79443980,
+        "sha256": "7f350f6d68d092d1b8bf0c2a890861c77bc6fee6d3a981d6aa342ef4f6732f0f",
         "compression": "gzip"
       },
       "database": {
         "bytes": 226091008,
-        "sha256": "1f19600e1488fa5cfe7290aa0b2e69f3c76b5c6067cf2b1aca3feb13d6e5be49",
+        "sha256": "467a5ede8bd0ec4c02b8dd78aedeffd6e7e4adc0d640876323ceedc36be0b6d5",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -644,18 +649,18 @@
     {
       "source_language": "nl",
       "source_language_name": "Dutch",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-nl.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-nl.sqlite.gz",
-        "bytes": 85216535,
-        "sha256": "e0381a80121e2a760874ba8940bf41f1f3f82ba4051bafc4f91bda2e6e785b68",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-nl.sqlite.gz",
+        "bytes": 85465997,
+        "sha256": "2d3d84f088c0e2d6c7b329d2dc7c9d7a8717eb0e2fdad82a3392d1b4ae5e1625",
         "compression": "gzip"
       },
       "database": {
         "bytes": 216109056,
-        "sha256": "711d2c12e142c4a8ee9361e2773fbac307141e74766f870e61d649be825c915d",
+        "sha256": "3b45b704f9bd0de8e8564e2a03d5195c5aad471cd983eb2a633cc9f5fca024c0",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -715,18 +720,18 @@
     {
       "source_language": "cs",
       "source_language_name": "Czech",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-cs.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-cs.sqlite.gz",
-        "bytes": 36432390,
-        "sha256": "7e77cf4663c734ab06c15d52efb2d125f1faa503700b478a23780f96784baaa5",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-cs.sqlite.gz",
+        "bytes": 36508462,
+        "sha256": "df69d48faf8087ff15886f0ca3027ac678757fe9c6c41b491ac0e5c71ef4582d",
         "compression": "gzip"
       },
       "database": {
         "bytes": 101642240,
-        "sha256": "e8f49258ede5fd98c9e7383d6006aeea68a4e79fe356965a1ca07baae0b6742f",
+        "sha256": "1647b51dcdf1f30a29819973ca47cf3428a94afdbde5a112e4e2acca1f14d888",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -786,18 +791,18 @@
     {
       "source_language": "tr",
       "source_language_name": "Turkish",
-      "version": "2026.12.27",
-      "release_tag": "dictionaries-v6-2026.12.27",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-tr.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27/termy-dictionary-tr.sqlite.gz",
-        "bytes": 59010469,
-        "sha256": "e0d39dee74bb437cddb0bfc6edef156a667148079587af5b2c364fa5161b7b74",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-tr.sqlite.gz",
+        "bytes": 59010436,
+        "sha256": "6a693b4273426a33f98123c717990c5fcdca3f5320e0089a7ba99b1433885f30",
         "compression": "gzip"
       },
       "database": {
         "bytes": 176357376,
-        "sha256": "ca643289c92a91b680f252e23de294eb0ab89cd8e90c0d0f82c5aca7c303fc23",
+        "sha256": "ea12d56dcf0735960cbaf55ba3b4ca95d59d1f8324a1af07be6461a88586fe74",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -857,18 +862,18 @@
     {
       "source_language": "ru",
       "source_language_name": "Russian",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-ru.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-ru.sqlite.gz",
-        "bytes": 182751733,
-        "sha256": "191b47bb75adbd01297ce9169769ccb1f957e6913afbb7ae83ca8aacd765a8ff",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-ru.sqlite.gz",
+        "bytes": 184334003,
+        "sha256": "77de3eec83d8d1b3bb1bbdf2b78ce697f5d085f2805436183225dd401d7d4c3b",
         "compression": "gzip"
       },
       "database": {
         "bytes": 676016128,
-        "sha256": "395fda5f6c99c1a38aba2529471c29a34be57fa023c41c3e014c07b0c8899ace",
+        "sha256": "ad8f3bca85cf71396ac0a4d817db9c8ae9b67237097c7bc57702e7fcd6fb8070",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -928,18 +933,18 @@
     {
       "source_language": "uk",
       "source_language_name": "Ukrainian",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-uk.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-uk.sqlite.gz",
-        "bytes": 34065308,
-        "sha256": "e38dd2546f8ec828f68da355248169c763adb79de8c0e5c7a922a6e49438bf73",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-uk.sqlite.gz",
+        "bytes": 34180747,
+        "sha256": "17663820d603b63c0231d74d9d678916ed8b360ad49a8cd0892b90d78a1bdd46",
         "compression": "gzip"
       },
       "database": {
         "bytes": 107696128,
-        "sha256": "c76869a1577bceb6b7c5b0e36aa110d6edb7a3a688bb409cd54a6cc4e9d9f9fd",
+        "sha256": "9db43413791bdbf28fa9a7c6941dd56fc1c0238c310a74d6c307cbc93f9c1b9a",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -999,29 +1004,29 @@
     {
       "source_language": "ja",
       "source_language_name": "Japanese",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-ja.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-ja.sqlite.gz",
-        "bytes": 41103653,
-        "sha256": "fba61b39f5c70d344656b1cfd2b18a12a9fb5dbd2b1f7bfa3166069c14eb81b4",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-ja.sqlite.gz",
+        "bytes": 42233392,
+        "sha256": "95d92d570b664e8dce0057af60a8741bc8fbd0d46ece6a69a94ca67e2750d3e6",
         "compression": "gzip"
       },
       "database": {
-        "bytes": 100143104,
-        "sha256": "442ea4384ffb3333cbb9829a7c0e536f4e53796611f40f16ac8bf1c2036782bf",
+        "bytes": 104787968,
+        "sha256": "8a2e6fd147a78282b3e01dd7291b5d085e82d8f5e645e8527491f8a96cd1916a",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
       },
       "content": {
-        "lemmas": 107839,
-        "senses": 162246,
-        "forms": 450015,
-        "translation_groups": 567504,
+        "lemmas": 107841,
+        "senses": 162248,
+        "forms": 450025,
+        "translation_groups": 577586,
         "cefr_entries": 0,
-        "translation_entries": 1768261,
+        "translation_entries": 1778809,
         "pronunciation_entries": 220,
         "synonym_entries": 21720,
         "noun_gender_entries": 0,
@@ -1064,24 +1069,29 @@
         "url": "https://kaikki.org/dictionary/downloads/ja/ja-extract.jsonl.gz",
         "sha256": "0181f6cc876913760f6188be2a306f795d7767aac6e825dfd4fe01305600d352",
         "license": "CC-BY-SA-4.0",
-        "attribution": "Japanese Wiktionary contributors"
+        "attribution": "Japanese Wiktionary contributors",
+        "english_glosses": {
+          "url": "https://kaikki.org/dictionary/Japanese/kaikki.org-dictionary-Japanese.jsonl.gz",
+          "sha256": "1e0b1e48498e5af6665bad258c5b713b824ff6cc8f6b7d8d9e33c2ad89838158",
+          "attribution": "English Wiktionary contributors"
+        }
       }
     },
     {
       "source_language": "zh",
       "source_language_name": "Chinese",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-zh.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-zh.sqlite.gz",
-        "bytes": 31696889,
-        "sha256": "bf10a707c01d3ec4522834500be09b3946d3750d5d5ec2f00c254f7622c5da99",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-zh.sqlite.gz",
+        "bytes": 32885450,
+        "sha256": "c61406b6b49e363283f8a44a5e69c18d4877e7098526c5248b7ba2d3ec19b42f",
         "compression": "gzip"
       },
       "database": {
-        "bytes": 71610368,
-        "sha256": "a6492ffdc882e0fd423d4517a6a4f8a3371c39cc791fae05aa91c89097737ce8",
+        "bytes": 76435456,
+        "sha256": "de030e87f0cf8cd474d047bdc035665de503bf3dd6a9b0bd49d8d6757d0cf7df",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -1090,9 +1100,9 @@
         "lemmas": 91592,
         "senses": 124308,
         "forms": 152284,
-        "translation_groups": 548626,
+        "translation_groups": 558511,
         "cefr_entries": 0,
-        "translation_entries": 1670051,
+        "translation_entries": 1679938,
         "pronunciation_entries": 237113,
         "synonym_entries": 134084,
         "noun_gender_entries": 0,
@@ -1135,24 +1145,29 @@
         "url": "https://kaikki.org/dictionary/downloads/zh/zh-extract.jsonl.gz",
         "sha256": "40a2c5e966e130bb960aea99d9f65ee15cee03449a789b0e6baa134fa115405a",
         "license": "CC-BY-SA-4.0",
-        "attribution": "Chinese Wiktionary contributors"
+        "attribution": "Chinese Wiktionary contributors",
+        "english_glosses": {
+          "url": "https://kaikki.org/dictionary/Chinese/kaikki.org-dictionary-Chinese.jsonl.gz",
+          "sha256": "9663c01322014cea417fbe4812cc073ca2d6a6998946edb244bf4f26853819c9",
+          "attribution": "English Wiktionary contributors"
+        }
       }
     },
     {
       "source_language": "ko",
       "source_language_name": "Korean",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-ko.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-ko.sqlite.gz",
-        "bytes": 16334509,
-        "sha256": "5014be166ae08a2d68a9e33044625db1a07ec8ff010eca49e38165f2962899c2",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-ko.sqlite.gz",
+        "bytes": 16739180,
+        "sha256": "c9270e103add5cf6333c614085e9728dbbf4ea516df1a2bf42badc28e1210d18",
         "compression": "gzip"
       },
       "database": {
-        "bytes": 37621760,
-        "sha256": "7ca7329a50fb960e72289e95df8b824a3ade5efbbfbebd682feff6775d7b87c3",
+        "bytes": 39301120,
+        "sha256": "e255de3ef9456fed4adb052f4c3f3a8f6aef00023ee295c268945dc49d08df89",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -1160,10 +1175,10 @@
       "content": {
         "lemmas": 57417,
         "senses": 65752,
-        "forms": 73804,
-        "translation_groups": 298231,
+        "forms": 73826,
+        "translation_groups": 300937,
         "cefr_entries": 0,
-        "translation_entries": 1027163,
+        "translation_entries": 1029870,
         "pronunciation_entries": 38042,
         "synonym_entries": 13332,
         "noun_gender_entries": 0,
@@ -1206,24 +1221,29 @@
         "url": "https://kaikki.org/dictionary/downloads/ko/ko-extract.jsonl.gz",
         "sha256": "676ee1ce7fe01048e8dd1d94d33a78e99673ecd8b2b587f83b8ed32b8771ac3b",
         "license": "CC-BY-SA-4.0",
-        "attribution": "Korean Wiktionary contributors"
+        "attribution": "Korean Wiktionary contributors",
+        "english_glosses": {
+          "url": "https://kaikki.org/dictionary/Korean/kaikki.org-dictionary-Korean.jsonl.gz",
+          "sha256": "2bf0aeac466458f2621e0ecfdd72b7b5b00a90c0e775443d55d369d6dab5ea83",
+          "attribution": "English Wiktionary contributors"
+        }
       }
     },
     {
       "source_language": "hi",
       "source_language_name": "Hindi",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-hi.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-hi.sqlite.gz",
-        "bytes": 20176184,
-        "sha256": "017c38aca99988e0da843181fcb3741be4652e90b52aa646df59c4c0994886ba",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-hi.sqlite.gz",
+        "bytes": 20278862,
+        "sha256": "a3c2082cc20e41095f0f341f7f731ea35fa6bc155c36f1f96a6469444b2fbd80",
         "compression": "gzip"
       },
       "database": {
         "bytes": 64778240,
-        "sha256": "92e062aca63686344f6994870de28f21565dc2fff57e5d0952051eeae37f4d5a",
+        "sha256": "0f89df685fa2ba014e62dc929e12c90ec11bd4a121b821f40f45ecc7d6928979",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -1283,18 +1303,18 @@
     {
       "source_language": "th",
       "source_language_name": "Thai",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-th.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-th.sqlite.gz",
-        "bytes": 9610454,
-        "sha256": "e5524deac755b204a0794c330e634b69b59bf60466e6cd5a796ef87ca3daedef",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-th.sqlite.gz",
+        "bytes": 10065394,
+        "sha256": "6147b3958fb93a217b157672f829326567fed649f9348f3336f7d5c279743ff3",
         "compression": "gzip"
       },
       "database": {
-        "bytes": 28315648,
-        "sha256": "ab2ddecf705dc0dd501e232b68f146932148a2830dd20857a6a02f27cfdb94d5",
+        "bytes": 29761536,
+        "sha256": "ef6b2eb800ae3d591b8cfb4fcb56164bb4e701f5407e26cb4e00863f8385d1b0",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -1303,9 +1323,9 @@
         "lemmas": 22174,
         "senses": 35824,
         "forms": 33260,
-        "translation_groups": 168709,
+        "translation_groups": 171659,
         "cefr_entries": 0,
-        "translation_entries": 595385,
+        "translation_entries": 598335,
         "pronunciation_entries": 25730,
         "synonym_entries": 5952,
         "noun_gender_entries": 0,
@@ -1348,24 +1368,29 @@
         "url": "https://kaikki.org/dictionary/downloads/th/th-extract.jsonl.gz",
         "sha256": "3beea36ab96ce04bd6536dc54e4bcccaea2caafe420d2360aad4eec986663343",
         "license": "CC-BY-SA-4.0",
-        "attribution": "Thai Wiktionary contributors"
+        "attribution": "Thai Wiktionary contributors",
+        "english_glosses": {
+          "url": "https://kaikki.org/dictionary/Thai/kaikki.org-dictionary-Thai.jsonl.gz",
+          "sha256": "fcd83d053ccc7856192ba785fe8be00eaf9b8e50ff1efbc97b2a8758a34f2c2c",
+          "attribution": "English Wiktionary contributors"
+        }
       }
     },
     {
       "source_language": "ro",
       "source_language_name": "Romanian",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-ro.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-ro.sqlite.gz",
-        "bytes": 42771746,
-        "sha256": "675919f4577a14e22e5b67c630944b4555f78b043c8c66a6ecd717a436c9e2fa",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-ro.sqlite.gz",
+        "bytes": 42858568,
+        "sha256": "e0a817d0e67534377a35a3699464707abccc03d5ea6888f9b956707f380935d2",
         "compression": "gzip"
       },
       "database": {
         "bytes": 115044352,
-        "sha256": "e481e5405eb61604b9dce6d5c8598233611d69b83a948758f74696de7a4aaec8",
+        "sha256": "fd6bcce044aa8966c6c375e9e98d3a81b6d3c6ef4af6587d12ce2dd59281191f",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -1425,18 +1450,18 @@
     {
       "source_language": "hu",
       "source_language_name": "Hungarian",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-hu.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-hu.sqlite.gz",
-        "bytes": 77378829,
-        "sha256": "f4fb089b1a3ce531395a3a39da57b915b576ec5e7f14a9b85c4e57cce125cf21",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-hu.sqlite.gz",
+        "bytes": 77530922,
+        "sha256": "a39cc289f255dec58a64132f10b103a3717c0b49c41d8bc2e38a021fd7be8c15",
         "compression": "gzip"
       },
       "database": {
         "bytes": 238120960,
-        "sha256": "3d937ae09c3e12a47d3bafd03a998b772e65435b77dabf880d5d9c88fc8f3ddd",
+        "sha256": "9241e85698a52683bf191e944165f46d42b0949545f097ed978dfcbd4bb63490",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -1496,18 +1521,18 @@
     {
       "source_language": "da",
       "source_language_name": "Danish",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-da.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-da.sqlite.gz",
-        "bytes": 20944279,
-        "sha256": "3e207af72bfc549f96a0fc5cda5593546bf762fade22aa39542e9616fdc1ce65",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-da.sqlite.gz",
+        "bytes": 20992528,
+        "sha256": "5ca3c4cfc030887f9f404ee7781a81192147970e5f2a4b8d7118b57d905433f3",
         "compression": "gzip"
       },
       "database": {
         "bytes": 48586752,
-        "sha256": "f65fb01c2808f4326e32532b43aaa6f963ec5b98d5ead3125b046e671c57afa6",
+        "sha256": "267c11d1b1c08c429f64a65b5fa39f38e3032189d3bb6476026beec36fc9e9f1",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -1567,18 +1592,18 @@
     {
       "source_language": "no",
       "source_language_name": "Norwegian Bokmål",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-no.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-no.sqlite.gz",
-        "bytes": 18650888,
-        "sha256": "d8c7b6c8a73c4945aab17b9f569aae09fb6c5ed1a174024734902685dc15d12d",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-no.sqlite.gz",
+        "bytes": 18695614,
+        "sha256": "70123d06386cc44bea55b94b6ba37689d8a4ea477b90437c56be99e45ab2af54",
         "compression": "gzip"
       },
       "database": {
         "bytes": 41816064,
-        "sha256": "d18e7a630c7c5546db13ccb429ca626e8953b84671e615b391043cd644bf6c8d",
+        "sha256": "4484cad5491b0a8affbe090a533e2ac1a05b8d53b470eea53923ba52726a8593",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -1638,18 +1663,18 @@
     {
       "source_language": "fi",
       "source_language_name": "Finnish",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-fi.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-fi.sqlite.gz",
-        "bytes": 649585687,
-        "sha256": "4b9e729c4b89043473b7a4ac8675b87c9a4ccffcb52785f7f635978237b30564",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-fi.sqlite.gz",
+        "bytes": 652332700,
+        "sha256": "15f2a90ba430ef1d651319d024a6177fc526d3172d625f3037a80182f1b4936d",
         "compression": "gzip"
       },
       "database": {
         "bytes": 2576887808,
-        "sha256": "70da0a769f4df7dadc5b2e4676c302c5f6b867d9d0e7de58dc351b789f26b71a",
+        "sha256": "a793c7b2ae688904032075502b38c551c2ba8749b0930940bf2ee02794954015",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -1709,26 +1734,26 @@
     {
       "source_language": "hr",
       "source_language_name": "Croatian",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-hr.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-hr.sqlite.gz",
-        "bytes": 24348428,
-        "sha256": "89e714daf6bb5eefc93971b6de3c38278cf5a8b63cbf03b2821aa1275b74976b",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-hr.sqlite.gz",
+        "bytes": 24417358,
+        "sha256": "9223159e7ab1fe6c69e51ae554c218a7ab679305c51bc993774857a25f4733cc",
         "compression": "gzip"
       },
       "database": {
-        "bytes": 77950976,
-        "sha256": "d185521f221f93b34d6f2d9df066c7ff141c1c143e500dcd5225ca0410338e19",
+        "bytes": 78106624,
+        "sha256": "cb407051f06dde58993a82c53107b384d58bc0854798520445dc2a014d3c2c99",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
       },
       "content": {
-        "lemmas": 38487,
-        "senses": 49788,
-        "forms": 912609,
+        "lemmas": 38491,
+        "senses": 49792,
+        "forms": 912636,
         "translation_groups": 253784,
         "cefr_entries": 0,
         "translation_entries": 656023,
@@ -1780,29 +1805,29 @@
     {
       "source_language": "sk",
       "source_language_name": "Slovak",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-sk.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-sk.sqlite.gz",
-        "bytes": 13748603,
-        "sha256": "e126b464f8ca777c0ba3ee8c390f7b5c693f847d48b977fdfc3db910e8f32c86",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-sk.sqlite.gz",
+        "bytes": 13835317,
+        "sha256": "2196b5d73666e5a3973b4958efe923bdadbe11c28320043e1704d7a6018b3048",
         "compression": "gzip"
       },
       "database": {
-        "bytes": 36442112,
-        "sha256": "cdd0598b7f23a3b59d4c2199bed721e1c8c3e8a9ce71633b83e80a434d98a6b0",
+        "bytes": 36655104,
+        "sha256": "457e1ac3912857dd9c1ec768e853a356d742ea77e9876a531240819479b3eeab",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
       },
       "content": {
-        "lemmas": 21067,
-        "senses": 24049,
-        "forms": 232511,
-        "translation_groups": 340511,
+        "lemmas": 21081,
+        "senses": 24064,
+        "forms": 232634,
+        "translation_groups": 340539,
         "cefr_entries": 0,
-        "translation_entries": 1004400,
+        "translation_entries": 1004655,
         "pronunciation_entries": 23913,
         "synonym_entries": 4394,
         "noun_gender_entries": 5319,
@@ -1851,26 +1876,26 @@
     {
       "source_language": "be",
       "source_language_name": "Belarusian",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-be.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-be.sqlite.gz",
-        "bytes": 15513623,
-        "sha256": "d7fb619ef52c1293212a62d93850cc1954055911b01bbd85c3a318c14c194860",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-be.sqlite.gz",
+        "bytes": 15586759,
+        "sha256": "dad968cbcfc262c5a52f1e2c3244c2f9652ebf21ef1576fcbb1963ee4b0f6204",
         "compression": "gzip"
       },
       "database": {
-        "bytes": 44273664,
-        "sha256": "de13e1c8daf767c951cbed5805294db3a110415753525e20b9e2d7e2c71f3480",
+        "bytes": 44441600,
+        "sha256": "223bdd404a4edba894610b15d880e9dbab87561d857636fe628d5b8598b3ae62",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
       },
       "content": {
-        "lemmas": 22231,
-        "senses": 28156,
-        "forms": 167095,
+        "lemmas": 22238,
+        "senses": 28163,
+        "forms": 167183,
         "translation_groups": 445496,
         "cefr_entries": 0,
         "translation_entries": 1354432,
@@ -1922,18 +1947,18 @@
     {
       "source_language": "bg",
       "source_language_name": "Bulgarian",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-bg.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-bg.sqlite.gz",
-        "bytes": 29838619,
-        "sha256": "993940d920eff7b1df2cb195509970e68c3ff75f20466986d3bfe1d03ef1001a",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-bg.sqlite.gz",
+        "bytes": 29958068,
+        "sha256": "b48eb87cce44be99e7f09b990c8d055e1bcec774b094f7d227110a3883de9beb",
         "compression": "gzip"
       },
       "database": {
         "bytes": 83767296,
-        "sha256": "cc08f1236245eeddf584672a7daa5198b9ba6acb54c3e8d6f5fb5d0d847022d5",
+        "sha256": "8a4b51c2405494ee1adaa9c4634b28f7afb6cff8eb846b3038e6e3df4411d801",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -1993,18 +2018,18 @@
     {
       "source_language": "mk",
       "source_language_name": "Macedonian",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-mk.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-mk.sqlite.gz",
-        "bytes": 34400414,
-        "sha256": "4b61db4b3c6d396a4d3a7d55bff0f957cf35d26d8d930e1817222324e44a800e",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-mk.sqlite.gz",
+        "bytes": 34533884,
+        "sha256": "d5a84f3de908c10905bc1f11a813bd08f2ad298475452bdba8203306b9312331",
         "compression": "gzip"
       },
       "database": {
         "bytes": 116240384,
-        "sha256": "462492b42a170495c2854ec049460356e44325ae9680ffa24a38c389144265a6",
+        "sha256": "35f836efcb1b9aaed37fbad008d6f31db5ce706b79c2a3620b98fb5e15c39d1f",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
@@ -2064,18 +2089,18 @@
     {
       "source_language": "el",
       "source_language_name": "Greek",
-      "version": "2026.12.20.2",
-      "release_tag": "dictionaries-v6-2026.12.20.2",
+      "version": "2026.12.27.1",
+      "release_tag": "dictionaries-v6-2026.12.27.1",
       "asset": {
         "name": "termy-dictionary-el.sqlite.gz",
-        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.20.2/termy-dictionary-el.sqlite.gz",
-        "bytes": 103785292,
-        "sha256": "0c33b09497af55ddd41d74ea8664225faffb3d48fe489f77e1104bf078872bed",
+        "url": "https://github.com/live-sound/Termy-Dictionaries/releases/download/dictionaries-v6-2026.12.27.1/termy-dictionary-el.sqlite.gz",
+        "bytes": 104709051,
+        "sha256": "05b25883671ebd019bebcc68f4d5e5c136ea2775734a1e2a62a842293f8702c7",
         "compression": "gzip"
       },
       "database": {
         "bytes": 397000704,
-        "sha256": "2f000845825ccc7e1179be95e199ca5067f5307a19a8589cf643c66c28125589",
+        "sha256": "4d02a473a23027f3c3ca5ade2cf4685bc1b5fe1bd21e94cd358e644b365b8777",
         "format": "sqlite3",
         "schema_version": 6,
         "application_id": "TERM"
